@@ -23,8 +23,8 @@ come on top. Speed is the movement speed attribute.
 
 Each class has its own base attributes (table above). In `[strength]`, `healthMultiplier` and `damageMultiplier`
 (default `1.0`) multiply the base values of all renegades when they spawn, before level scaling such as Dynamic
-Difficulty is applied on top; `damageMultiplier` also scales the archer's arrows. Renegades that already exist keep
-their values.
+Difficulty is applied on top; `damageMultiplier` also scales the archer's arrows and, with Spell Power, the spell power
+casters get from their gear. Renegades that already exist keep their values.
 
 ## How renegades fight
 

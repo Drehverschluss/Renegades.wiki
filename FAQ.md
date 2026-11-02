@@ -33,8 +33,11 @@ Two datapack overrides:
    { "neoforge:conditions": [ { "type": "neoforge:false" } ], "leader": "renegades:warrior" }
    ```
 
-`/renegades groups <leader>` shows which templates are still loaded. Spawn eggs and commands still work. The four
-classes of other mods are off automatically when their mod is not installed.
+`/renegades groups <leader>` shows which templates are still loaded: switched-off groups disappear from the list, while
+the class's own templates (e.g. `priest_solo`) stay listed but are never picked, because the biome tag is empty.
+`/renegades spawngroup` reports a switched-off group as unknown. Spawn eggs, `/summon` and `/renegades spawngroup` with
+the class's own templates still spawn it. The four classes of other mods are off automatically when their mod is not
+installed.
 
 ### Can I limit a class to some biomes or dimensions?
 

@@ -60,4 +60,5 @@ an aqua/terra/wind staff of tier 2-3 (not wands), 0.5 % per entry.
 
 ## Config
 
-`healingMultiplier` in `[combat]` (springwater).
+`healingMultiplier` in `[combat]` (springwater heal). With `enablePriestHealing = false`, springwater is only cast
+against enemies close by, not to heal wounded allies.

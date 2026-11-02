@@ -28,7 +28,7 @@ Multiplies the base values of the attributes when a renegade spawns, before leve
 | Option | Default | Range | Effect |
 |---|---|---|---|
 | `healthMultiplier` | `1.0` | 0.1–10.0 | Multiplier for the base max health. |
-| `damageMultiplier` | `1.0` | 0.1–10.0 | Multiplier for the base attack damage; also scales the archer's arrows. |
+| `damageMultiplier` | `1.0` | 0.1–10.0 | Multiplier for the base attack damage; also scales the archer's arrows and bolts and, with Spell Power, the spell power casters get from their gear. |
 
 ## `[spawns]`
 
@@ -54,13 +54,13 @@ Combat behavior. Timings, ranges and cooldowns are defined per class (see [[Clas
 | Option | Default | Range | Effect |
 |---|---|---|---|
 | `enableParry` | `true` | – | Warrior: sometimes parries close melee hits (half damage and a counter-strike). |
-| `enableDodge` | `true` | – | Rogue: sometimes evades a heavy hit (more than 4 damage) completely with a sidestep. |
+| `enableDodge` | `true` | – | Rogue: sometimes evades a heavy hit (more than 4 damage) completely with a sidestep. The forcemaster's side step is not affected. |
 | `enableStealth` | `true` | – | Rogue: turns invisible while stalking. Armor and held items stay visible. |
 | `enableBrace` | `true` | – | Paladin: braces after a heavy hit (shield block, or half damage without a shield). |
-| `enableLeap` | `true` | – | Paladin: leaps at distant targets and lands with a ground impact. |
+| `enableLeap` | `true` | – | Paladin: leaps at distant targets and lands with a ground impact. The berserker's leap has its own option (`enableGuillotine`). |
 | `enableTraps` | `true` | – | Archer: throws traps that go off when an enemy comes close. |
 | `enableNova` | `true` | – | Wizard: blasts an area around it when an enemy comes close. |
-| `enablePriestHealing` | `true` | – | Priest (and the guardian bard's song heal): heals and shields allies. If false, the priest only protects and attacks. |
+| `enablePriestHealing` | `true` | – | The priest heals its allies, the guardian bard's song heals a little, and the aqua elemental wizard also casts springwater to heal wounded allies. If false, the priest only protects (absorption) and attacks, the song does not heal, and springwater is only cast against enemies close by. |
 | `healingMultiplier` | `1.0` | 0.0–5.0 | Multiplies all healing done by renegades; the caps per heal still apply. |
 | `cooldownGroupScaling` | `true` | – | Renegades fighting near other renegades get somewhat shorter cooldowns: at most 25 % shorter than alone, never below 1 second. |
 | `enableBerserkerRage` | `true` | – | Berserker: stronger below 50 % health (up to +40 % damage, +25 % speed, shorter cooldowns). |
@@ -81,4 +81,4 @@ Only with Apotheosis installed. See [Elites (Apotheosis)](Elites-Apotheosis).
 | Option | Default | Range | Effect |
 |---|---|---|---|
 | `apotheosisEliteGear` | `true` | – | Each Apotheosis affix item a renegade gets on spawn upgrades one of its own pieces instead. If false, Apotheosis has no effect on renegade gear (and there are no elite sets). |
-| `fullSetEliteChance` | `0.0` | 0.0–1.0 | Chance per spawn (not from (trial) spawners, only with a player in the world) that all worn pieces get affixes with the same rarity. Needs `apotheosisEliteGear`. E.g. `0.02` = 2 %. |
+| `fullSetEliteChance` | `0.0` | 0.0–1.0 | Chance per spawn (not from (trial) spawners, only while a player is in the world) that all worn pieces get affixes with the same rarity. Needs `apotheosisEliteGear`. E.g. `0.02` = 2 %. |

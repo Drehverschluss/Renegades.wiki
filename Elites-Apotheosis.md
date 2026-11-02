@@ -38,7 +38,7 @@ projectile affixes on arrows (and on knives from the off-hand dagger). Spells do
 | Option (section `[elite]`) | Default | Effect |
 |---|---|---|
 | `apotheosisEliteGear` | `true` | Augment items upgrade the renegade's own pieces. If false, Apotheosis has no effect on renegade gear (and there are no elite sets). |
-| `fullSetEliteChance` | `0.0` | Chance per spawn (not from (trial) spawners, only with a player in the world) for an elite set. E.g. `0.02` = 2 %. |
+| `fullSetEliteChance` | `0.0` | Chance per spawn (not from (trial) spawners, only while a player is in the world) for an elite set. E.g. `0.02` = 2 %. |
 
 ## Debug command
 
