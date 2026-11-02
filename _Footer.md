@@ -1,0 +1,1 @@
+Renegades for NeoForge 1.21.1 · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/renegades) · [Source](https://github.com/Drehverschluss/Renegades) · [Report a bug](https://github.com/Drehverschluss/Renegades/issues)
